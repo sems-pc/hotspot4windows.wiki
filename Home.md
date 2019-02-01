@@ -1,8 +1,5 @@
 Welcome to the hotspot4windows wiki!
 
-Wireless hotspot Python package in Windows environment.If you like this package,
-you can [follow me on Github](https://github.com/ying2002).
-
 **Because of the problem of the package called "Getpass", this package only works in Windows CMD, in order that you can use  this package with pleasure, please:**
 
 1. Save the Python file.
