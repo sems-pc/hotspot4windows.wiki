@@ -12,3 +12,4 @@ Welcome to the hotspot4windows wiki!
 If you have any question, please send an E-mail to:
 
 877259039@qq.com
+**This note is only for new versions to be uploaded.**
