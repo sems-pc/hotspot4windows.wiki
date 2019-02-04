@@ -10,10 +10,10 @@ Alpha version(Not shown on Pypi)
 
 After Feb 4th,2019:
 
-0.19.1
+1.19.1
 
 Password Settings: Direct input is no longer used, but instead password input.
 
-0.19.2
+1.19.2
 
 Under development.
