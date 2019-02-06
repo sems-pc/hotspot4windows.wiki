@@ -8,6 +8,8 @@ Welcome to the hotspot4windows wiki!
 4. Run "cd /(The location of Python File)" in Windows CMD.
 5. Run "python (filename).py" in Windows CMD.
 
+[Not understand?](https://www.bilibili.com/video/av42809262)
+
 If you have any question, please send an E-mail to:
 
 877259039@qq.com
