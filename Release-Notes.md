@@ -1,3 +1,5 @@
+EN:
+
 Before Feb 4th,2019:
 
 1.0
@@ -17,3 +19,25 @@ Password Settings: Direct input is no longer used, but instead password input.
 1.19.2
 
 Under development.
+
+ZH:
+
+2019年2月4日（除夕）之前：
+
+1.0
+
+初始版本
+
+1.2
+
+内测版（未在PyPi上显示）
+
+2019年2月4日（除夕）之后：
+
+1.19.1
+
+密码设置：不再使用直接输入，取而代之的是密码输入。
+
+1.19.2
+
+开发中
