@@ -18,7 +18,7 @@ Password Settings: Direct input is no longer used, but instead password input.
 
 1.19.2
 
-Under development.
+Remove the "Hotspot" in the middle and add the content of network card detection.
 
 ZH:
 
@@ -40,4 +40,4 @@ ZH:
 
 1.19.2
 
-开发中
+去掉中间的“Hotspot”，并且增加了网卡检测内容。
