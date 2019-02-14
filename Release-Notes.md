@@ -18,7 +18,7 @@ Password Settings: Direct input is no longer used, but instead password input.
 
 1.19.2
 
-Remove the "Hotspot" in the middle and add the wireless network card detection function.
+Remove the "Hotspot" in the middle and add the wireless network card detection.
 
 ZH:
 
