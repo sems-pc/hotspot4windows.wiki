@@ -1,4 +1,4 @@
-#EOL date for Hotspot4windows(Hotspot4windows的终止支持日期)
+# EOL date for Hotspot4windows(Hotspot4windows的终止支持日期)
 
 **(ZH)版本生命周期制定规则：从发布日期开始计算，末尾数字为0，单号为非L版本，生命周期为6个月，双号为L（长期支持）版本，生命周期为1年。**
 
