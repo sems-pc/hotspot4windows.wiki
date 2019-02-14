@@ -19,3 +19,5 @@
 1.19.2:12th February,2020
 
 1.19.3:TBA(It is expected to be released in the summer of 2019.)
+
+**请注意：时间以GMT+8凌晨12点时间为准。（Notice：The time is GMT+8:00 a.m.）**
