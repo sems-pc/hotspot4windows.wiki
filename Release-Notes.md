@@ -20,6 +20,10 @@ Password Settings: Direct input is no longer used, but instead password input.
 
 Remove the "Hotspot" in the middle and add the wireless network card detection.
 
+1.19.3
+
+Conceptual version。
+
 ZH:
 
 2019年2月4日（除夕）之前：
@@ -41,3 +45,7 @@ ZH:
 1.19.2
 
 去掉中间的“Hotspot”，并且增加了无线网卡检测功能。
+
+1.19.3
+
+概念版本。
