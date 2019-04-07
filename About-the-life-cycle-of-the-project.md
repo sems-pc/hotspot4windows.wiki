@@ -20,4 +20,4 @@
 
 1.19.3:TBA(It is expected to be released in the summer of 2019.)
 
-**请注意：时间以GMT+8凌晨12点时间为准。（Notice：The time is GMT+8:00 a.m.）**
+**请注意：时间以北京时间（GMT+8）凌晨12点时间为准。（The time is 12 a.m. Beijing time(GMT+8).）**
