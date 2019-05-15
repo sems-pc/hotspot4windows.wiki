@@ -22,7 +22,7 @@ Remove the "Hotspot" in the middle and add the wireless network card detection.
 
 1.19.3
 
-Conceptual version。
+Conceptual version.
 
 ZH:
 
