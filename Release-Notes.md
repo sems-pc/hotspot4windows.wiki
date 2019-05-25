@@ -22,7 +22,9 @@ Remove the "Hotspot" in the middle and add the wireless network card detection.
 
 1.19.3
 
-Conceptual version.
+Add a quick setup module (using the following function).
+
+`hotspot4windows.faststart(ssid, password)`
 
 ZH:
 
@@ -48,4 +50,6 @@ ZH:
 
 1.19.3
 
-概念版本。
+添加快速设置模块（使用以下函数即可）。
+
+`hotspot4windows.faststart(ssid, password)`
