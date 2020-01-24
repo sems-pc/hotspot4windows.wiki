@@ -8,16 +8,16 @@
 
 1.19.2：2021年2月14日
 
-1.19.3：2020年5月25日
+1.19.3（Final）：长期
 
 **(EN)Version Life Cycle Rules: Starting from the release date, the final number is 0 or the single number is non-L version, the life cycle is 1 year, the double number is L (long-term support) version, and the life cycle is 2 years.**
 
-1.0:7th November,2019
+1.0:7th November 2019
 
-1.19.1:4th February,2010
+1.19.1:4th February 2010
 
-1.19.2:14th February,2021
+1.19.2:14th February 2021
 
-1.19.3:25th May, 2020
+1.19.3(Final):长期
 
 **请注意：时间以北京时间（GMT+8）凌晨12点时间为准。（The time is 12 a.m. Beijing time(GMT+8).）**
